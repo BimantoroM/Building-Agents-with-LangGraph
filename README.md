@@ -25,7 +25,7 @@ START → extract → planner → ada tool_calls? → ya → tools → kembali k
 
 Tool: `web_search` (Tavily), `calculator`, `convert_currency`.
 
-## Teknologi
+## Tools
 
 Python, LangGraph, LangChain, Groq (`openai/gpt-oss-120b`), Tavily, LangSmith.
 
